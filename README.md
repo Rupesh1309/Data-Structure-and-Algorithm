@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0007-reverse-integer](https://github.com/Rupesh1309/Data-Structure-and-Algorithm/tree/master/0007-reverse-integer) |
 | [0048-rotate-image](https://github.com/Rupesh1309/Data-Structure-and-Algorithm/tree/master/0048-rotate-image) |
+| [0202-happy-number](https://github.com/Rupesh1309/Data-Structure-and-Algorithm/tree/master/0202-happy-number) |
 | [0445-add-two-numbers-ii](https://github.com/Rupesh1309/Data-Structure-and-Algorithm/tree/master/0445-add-two-numbers-ii) |
 | [0509-fibonacci-number](https://github.com/Rupesh1309/Data-Structure-and-Algorithm/tree/master/0509-fibonacci-number) |
 | [0633-sum-of-square-numbers](https://github.com/Rupesh1309/Data-Structure-and-Algorithm/tree/master/0633-sum-of-square-numbers) |
@@ -48,6 +49,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0141-linked-list-cycle](https://github.com/Rupesh1309/Data-Structure-and-Algorithm/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/Rupesh1309/Data-Structure-and-Algorithm/tree/master/0142-linked-list-cycle-ii) |
 | [0160-intersection-of-two-linked-lists](https://github.com/Rupesh1309/Data-Structure-and-Algorithm/tree/master/0160-intersection-of-two-linked-lists) |
+| [0202-happy-number](https://github.com/Rupesh1309/Data-Structure-and-Algorithm/tree/master/0202-happy-number) |
 | [0205-isomorphic-strings](https://github.com/Rupesh1309/Data-Structure-and-Algorithm/tree/master/0205-isomorphic-strings) |
 | [0242-valid-anagram](https://github.com/Rupesh1309/Data-Structure-and-Algorithm/tree/master/0242-valid-anagram) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/Rupesh1309/Data-Structure-and-Algorithm/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
@@ -218,6 +220,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0142-linked-list-cycle-ii](https://github.com/Rupesh1309/Data-Structure-and-Algorithm/tree/master/0142-linked-list-cycle-ii) |
 | [0143-reorder-list](https://github.com/Rupesh1309/Data-Structure-and-Algorithm/tree/master/0143-reorder-list) |
 | [0160-intersection-of-two-linked-lists](https://github.com/Rupesh1309/Data-Structure-and-Algorithm/tree/master/0160-intersection-of-two-linked-lists) |
+| [0202-happy-number](https://github.com/Rupesh1309/Data-Structure-and-Algorithm/tree/master/0202-happy-number) |
 | [0234-palindrome-linked-list](https://github.com/Rupesh1309/Data-Structure-and-Algorithm/tree/master/0234-palindrome-linked-list) |
 | [0283-move-zeroes](https://github.com/Rupesh1309/Data-Structure-and-Algorithm/tree/master/0283-move-zeroes) |
 | [0287-find-the-duplicate-number](https://github.com/Rupesh1309/Data-Structure-and-Algorithm/tree/master/0287-find-the-duplicate-number) |
@@ -297,6 +300,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0141-linked-list-cycle](https://github.com/Rupesh1309/Data-Structure-and-Algorithm/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/Rupesh1309/Data-Structure-and-Algorithm/tree/master/0142-linked-list-cycle-ii) |
+| [0202-happy-number](https://github.com/Rupesh1309/Data-Structure-and-Algorithm/tree/master/0202-happy-number) |
 | [0287-find-the-duplicate-number](https://github.com/Rupesh1309/Data-Structure-and-Algorithm/tree/master/0287-find-the-duplicate-number) |
 ## Backtracking
 |  |

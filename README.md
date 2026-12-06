@@ -9,6 +9,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0007-reverse-integer](https://github.com/Rupesh1309/Data-Structure-and-Algorithm/tree/master/0007-reverse-integer) |
 | [0048-rotate-image](https://github.com/Rupesh1309/Data-Structure-and-Algorithm/tree/master/0048-rotate-image) |
 | [0202-happy-number](https://github.com/Rupesh1309/Data-Structure-and-Algorithm/tree/master/0202-happy-number) |
+| [0231-power-of-two](https://github.com/Rupesh1309/Data-Structure-and-Algorithm/tree/master/0231-power-of-two) |
 | [0445-add-two-numbers-ii](https://github.com/Rupesh1309/Data-Structure-and-Algorithm/tree/master/0445-add-two-numbers-ii) |
 | [0509-fibonacci-number](https://github.com/Rupesh1309/Data-Structure-and-Algorithm/tree/master/0509-fibonacci-number) |
 | [0633-sum-of-square-numbers](https://github.com/Rupesh1309/Data-Structure-and-Algorithm/tree/master/0633-sum-of-square-numbers) |
@@ -36,6 +37,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0136-single-number](https://github.com/Rupesh1309/Data-Structure-and-Algorithm/tree/master/0136-single-number) |
 | [0137-single-number-ii](https://github.com/Rupesh1309/Data-Structure-and-Algorithm/tree/master/0137-single-number-ii) |
 | [0191-number-of-1-bits](https://github.com/Rupesh1309/Data-Structure-and-Algorithm/tree/master/0191-number-of-1-bits) |
+| [0231-power-of-two](https://github.com/Rupesh1309/Data-Structure-and-Algorithm/tree/master/0231-power-of-two) |
 | [0287-find-the-duplicate-number](https://github.com/Rupesh1309/Data-Structure-and-Algorithm/tree/master/0287-find-the-duplicate-number) |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/Rupesh1309/Data-Structure-and-Algorithm/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
 | [1486-xor-operation-in-an-array](https://github.com/Rupesh1309/Data-Structure-and-Algorithm/tree/master/1486-xor-operation-in-an-array) |
@@ -195,6 +197,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0143-reorder-list](https://github.com/Rupesh1309/Data-Structure-and-Algorithm/tree/master/0143-reorder-list) |
 | [0203-remove-linked-list-elements](https://github.com/Rupesh1309/Data-Structure-and-Algorithm/tree/master/0203-remove-linked-list-elements) |
 | [0206-reverse-linked-list](https://github.com/Rupesh1309/Data-Structure-and-Algorithm/tree/master/0206-reverse-linked-list) |
+| [0231-power-of-two](https://github.com/Rupesh1309/Data-Structure-and-Algorithm/tree/master/0231-power-of-two) |
 | [0234-palindrome-linked-list](https://github.com/Rupesh1309/Data-Structure-and-Algorithm/tree/master/0234-palindrome-linked-list) |
 | [0509-fibonacci-number](https://github.com/Rupesh1309/Data-Structure-and-Algorithm/tree/master/0509-fibonacci-number) |
 | [1823-find-the-winner-of-the-circular-game](https://github.com/Rupesh1309/Data-Structure-and-Algorithm/tree/master/1823-find-the-winner-of-the-circular-game) |

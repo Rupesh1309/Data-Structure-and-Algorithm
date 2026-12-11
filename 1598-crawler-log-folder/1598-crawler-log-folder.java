@@ -12,11 +12,6 @@ class Solution {
                 st.push(logs[i]);
             }
         }
-        int count=0;
-        while(!st.isEmpty()){
-            st.pop();
-            count++;
-        }
-        return count;
+        return st.size();
     }
 }

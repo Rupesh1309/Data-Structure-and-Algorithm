@@ -26,6 +26,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/Rupesh1309/Data-Structure-and-Algorithm/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
 | [3622-check-divisibility-by-digit-sum-and-product](https://github.com/Rupesh1309/Data-Structure-and-Algorithm/tree/master/3622-check-divisibility-by-digit-sum-and-product) |
 | [3658-gcd-of-odd-and-even-sums](https://github.com/Rupesh1309/Data-Structure-and-Algorithm/tree/master/3658-gcd-of-odd-and-even-sums) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Rupesh1309/Data-Structure-and-Algorithm/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/Rupesh1309/Data-Structure-and-Algorithm/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 | [3870-count-commas-in-range](https://github.com/Rupesh1309/Data-Structure-and-Algorithm/tree/master/3870-count-commas-in-range) |
 | [3871-count-commas-in-range-ii](https://github.com/Rupesh1309/Data-Structure-and-Algorithm/tree/master/3871-count-commas-in-range-ii) |
@@ -102,6 +103,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Rupesh1309/Data-Structure-and-Algorithm/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/Rupesh1309/Data-Structure-and-Algorithm/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2300-successful-pairs-of-spells-and-potions](https://github.com/Rupesh1309/Data-Structure-and-Algorithm/tree/master/2300-successful-pairs-of-spells-and-potions) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Rupesh1309/Data-Structure-and-Algorithm/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Array
 |  |
 | ------- |
@@ -165,6 +167,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/Rupesh1309/Data-Structure-and-Algorithm/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
 | [3688-bitwise-or-of-even-numbers-in-an-array](https://github.com/Rupesh1309/Data-Structure-and-Algorithm/tree/master/3688-bitwise-or-of-even-numbers-in-an-array) |
 | [3718-smallest-missing-multiple-of-k](https://github.com/Rupesh1309/Data-Structure-and-Algorithm/tree/master/3718-smallest-missing-multiple-of-k) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Rupesh1309/Data-Structure-and-Algorithm/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/Rupesh1309/Data-Structure-and-Algorithm/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 | [3838-weighted-word-mapping](https://github.com/Rupesh1309/Data-Structure-and-Algorithm/tree/master/3838-weighted-word-mapping) |
 | [3875-construct-uniform-parity-array-i](https://github.com/Rupesh1309/Data-Structure-and-Algorithm/tree/master/3875-construct-uniform-parity-array-i) |
@@ -394,6 +397,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/Rupesh1309/Data-Structure-and-Algorithm/tree/master/0921-minimum-add-to-make-parentheses-valid) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Rupesh1309/Data-Structure-and-Algorithm/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Monotonic Stack
 |  |
 | ------- |
